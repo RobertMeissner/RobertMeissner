@@ -95,7 +95,7 @@
     "hast-util-to-jsx-runtime": "^2.3.6",
     "is-absolute-url": "^4.0.1",
     "isomorphic-git": "^1.36.3",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.3",
     "lightningcss": "^1.31.1",
     "micromorph": "^0.4.5",
     "minimatch": "^11.0.25",
